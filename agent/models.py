@@ -9,9 +9,11 @@ load_dotenv()
 
 # Create a chat model instance using the specified model name.
 model = init_chat_model(model="gpt-6-luna")
+#model = init_chat_model(model="gpt-4o-mini")
+
 
 # Send a text prompt to the model and store its response.
-response = model.invoke("Tell me something about deepeval in 2 sentences")
+#response = model.invoke("Tell me something about deepeval in 2 sentences")
 
 # Print only the text content from the model's response.
-print(response.content)
+#print(response.content)
