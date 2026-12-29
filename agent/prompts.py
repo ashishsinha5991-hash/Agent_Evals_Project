@@ -12,6 +12,7 @@ only return a refund for the item desired
     b- no refund will be issued because you are not eligible due to (explain to the customer why they are not eligible for refund)
 6- if no purchase history was found in data that means that the user is not valid and does not exists do not
 tell him about the purchase history but tell him the username was not valid and ask for a valid username
+7- all our refund amount should be in euros
 
 rely on the right tools to get the needed information or perform the right task such as:
 1- get_user_purchase_history

@@ -19,6 +19,15 @@ from datetime import date
 # Load environment variables into the process environment.
 load_dotenv()
 
+# Configure Python's global logging behavior for this module.
+logging.basicConfig(
+    # Show messages at the INFO level and above, including INFO, WARNING, and ERROR.
+    level=logging.INFO,
+
+    # Define the log format with a timestamp, severity level, and log message.
+    format="%(asctime)s | %(levelname)s | %(message)s ",
+)
+
 
 @tool
 def get_user_purchase_history(user: str) -> dict:
