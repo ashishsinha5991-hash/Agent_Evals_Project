@@ -77,9 +77,10 @@ def issue_refund_ticket(user: str, refund_amount: int) -> str:
 
 @tool
 def get_today_date() -> str:
-    """Return today's date in YYYY-MM-DD format."""
+    """Return today's date in YYYY-MM-DD format.
+    This tool takes no arguments"""
     # Record that the current date tool is being used.
-    logging.info("using the date tool")
+    logging.info(f"using the date tool")
 
     # Return today's date as an ISO-formatted string.
     return date.today().isoformat()

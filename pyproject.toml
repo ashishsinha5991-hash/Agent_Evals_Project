@@ -8,9 +8,11 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "deepeval>=4.3.7",
     "dotenv>=0.9.9",
     "langchain>=1.7.1",
     "langchain-openai>=1.8.11",
+    "pywin32>=312; sys_platform == 'win32'",
 ]
 
 [project.scripts]
